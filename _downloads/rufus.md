@@ -14,7 +14,7 @@ changefreq: monthly
 priority: 0.5
 published: true
 create_date: "2026-09-15"
-modified_date: "2026-09-15"
+modified_date: "2026-11-23"
 created_by:
 modified_by:
 comments: true
@@ -27,9 +27,9 @@ faq:
   - q: "Will it erase my USB drive?"
     a: "Yes, completely. Back up anything on the stick before writing an image."
 ###
-version: 4.15
+version: 4.16
 size: 1.9 MB
-downloadurl: https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15.exe
+downloadurl: https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe
 response: 200
 by: Pete Batard
 by_link: https://rufus.ie/
