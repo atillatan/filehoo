@@ -14,7 +14,7 @@ changefreq: monthly
 priority: 0.5
 published: true
 create_date: "2026-09-16"
-modified_date: "2026-12-14"
+modified_date: "2026-12-21"
 created_by:
 modified_by:
 comments: true
@@ -27,9 +27,9 @@ faq:
   - q: "Does it need codec packs?"
     a: "No, it bundles LAV Filters and plays practically everything out of the box."
 ###
-version: 2.8.6
-size: 22.2 MB
-downloadurl: https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe
+version: 2.8.7
+size: 22.9 MB
+downloadurl: https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.exe
 response: 200
 by: clsid2
 by_link: https://github.com/clsid2/mpc-hc

@@ -14,7 +14,7 @@ changefreq: monthly
 priority: 0.5
 published: true
 create_date: "2026-09-15"
-modified_date: "2026-09-15"
+modified_date: "2026-12-21"
 created_by:
 modified_by:
 comments: true
@@ -27,9 +27,9 @@ faq:
   - q: "Why is converting slow?"
     a: "Video encoding is heavy by nature. Enable hardware encoding (NVENC, QSV, AMF) in preferences for a large speedup at slight quality cost."
 ###
-version: 1.11.2
-size: 24.2 MB
-downloadurl: https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe
+version: 1.12.0
+size: 25.5 MB
+downloadurl: https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe
 response: 200
 by: HandBrake Team
 by_link: https://handbrake.fr/
