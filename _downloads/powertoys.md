@@ -14,7 +14,7 @@ changefreq: monthly
 priority: 0.5
 published: true
 create_date: "2026-09-15"
-modified_date: "2026-12-07"
+modified_date: "2026-12-28"
 created_by:
 modified_by:
 comments: true
@@ -27,9 +27,9 @@ faq:
   - q: "Does it slow down Windows?"
     a: "No measurable impact for typical use; each utility can be disabled individually if unused."
 ###
-version: 0.102.3290
-size: 290.1 MB
-downloadurl: https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe
+version: 0.103.3551
+size: 301.1 MB
+downloadurl: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe
 response: 200
 by: Microsoft
 by_link: https://learn.microsoft.com/windows/powertoys/
